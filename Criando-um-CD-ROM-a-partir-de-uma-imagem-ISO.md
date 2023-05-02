@@ -1,0 +1,3 @@
+Criando um CD-ROM a partir de uma imagem ISO
+
+ggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg
