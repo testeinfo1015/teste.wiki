@@ -11,16 +11,16 @@
 * TWITTER: siga o desenrolar do livro no Twitter [http://twitter.com/eribertomota eribertomota].</big></big>
 
 
-==Parte I - Conceitos básicos==
+# Parte I - Conceitos básicos
 
-* Capítulo 1 • História do GNU/Linux 
-* Capítulo 2 • Qual distribuição utilizar? 
-* Capítulo 3 • Discos e partições de disco 
-* Capítulo 4 • Memória virtual 
-* Capítulo 5 • Filesystems 
-* Capítulo 6 • Estrutura de diretórios no GNU/Linux 
-* Capítulo 7 • Inicialização do sistema 
-* Capítulo 8 • Requisitos para a instalação do GNU/Linux 
+- Capítulo 1 • História do GNU/Linux 
+- Capítulo 2 • Qual distribuição utilizar? 
+- Capítulo 3 • Discos e partições de disco 
+- Capítulo 4 • Memória virtual 
+- Capítulo 5 • Filesystems 
+- Capítulo 6 • Estrutura de diretórios no GNU/Linux 
+- Capítulo 7 • Inicialização do sistema 
+- Capítulo 8 • Requisitos para a instalação do GNU/Linux 
 * Capítulo 9 • Instalação do GNU/Linux 
 * Capítulo 10 • Entendendo um pouco sobre o sistema 
 * Capítulo 11 • Ajustes pós-instalação 
