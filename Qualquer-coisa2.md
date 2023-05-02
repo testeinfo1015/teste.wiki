@@ -27,9 +27,12 @@
 * Capítulo 12 • Navegação em diretórios 
 * Capítulo 13 • Identificação de usuários, grupos e processos 
 
- '''N''' - Novo / '''A''' - Prevista alteração de conteúdo / '''W''' - Escrito / '''E''' - Revisado por Eriberto / '''O''' - Revisado pelo revisor ortográfico /
+``` 
+'''N''' - Novo / '''A''' - Prevista alteração de conteúdo / '''W''' - Escrito / '''E''' - Revisado por Eriberto / '''O''' - Revisado pelo revisor ortográfico /
  '''L''' - Revisado folheando páginas do livro / '''D''' - Apagadas as exclusões / '''S''' - Verificado o sumário / '''F''' - Verificadas as figuras /
  '''H''' - Verificados os Hiperlinks / '''RS''' - Revisão final simplificada ok / '''R''' - Revisão final detalhada ok / '''EN''' - Enviado para Novatec
+
+``` 
 
 ==Parte II • Gerência do GNU/Linux==
 
