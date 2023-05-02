@@ -16,10 +16,9 @@ Corpo.
 - ![#c5f015] blue `#c5f015`
 - ![#1589F0] green `#1589F0`
 
-```diff
+diff
 - text in red
 + text in green
 ! text in orange
 # text in gray
 @@ text in purple (and bold)@@
-```
