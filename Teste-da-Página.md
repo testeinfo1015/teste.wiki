@@ -7,3 +7,5 @@ Corpo.
 
 - [x] Implementar a classe x
 - [x] Implementar a classe y
+
+Este é um {c:red}texto vermelho.{/c}
